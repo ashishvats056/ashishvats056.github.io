@@ -189,8 +189,9 @@
                     <p>
                         I'm a Software Development Engineer at Razorpay building backend and infrastructure
                         systems at scale.
-                        I work across fintech, distributed systems, API gateways, reliability and developer
-                        automation.
+                        I work across fintech, distributed systems, API gateways, authn/authz, reliability, on-call and
+                        developer automation, and lately on safe AI-agent tooling (MCP servers with human
+                        approval built in).
                     </p>
 
                     <p>
@@ -259,7 +260,7 @@
                                 </h4>
 
                                 <p class="service-item-text">
-                                    High-throughput ingestion pipelines and
+                                    Large-scale ingestion pipelines and
                                     caching layers that keep analytics queries
                                     fast at scale.
                                 </p>
@@ -524,41 +525,38 @@
                             <span>Sep 2024 — Present | Bengaluru, India | Go, PHP</span>
 
                             <p class="timeline-text">
-                                • Built an AI-driven alert analysis workflow that analyzes production
-                                incident alerts and suggests root causes and fixes, accelerating
-                                resolution for ~80% of critical alerts.
+                                • Designed and built authentication, authorization and maker-checker approvals for the API gateway
+                                control plane so service teams self-onboard safely, plus an MCP server through which AI agents act
+                                only with the user's own permissions and explicit human approval.
                             </p>
                             <p class="timeline-text">
-                                • Designed and implemented a high-throughput merchant risk screening
-                                pipeline, ingesting 30M+ revoked mobile-number records from CDOT India
-                                initially and ~100K daily thereafter, identifying 1,000+ fraudulent
-                                accounts.
+                                • Built an AI-driven alert analysis workflow that suggests root causes and fixes for production
+                                incidents, cutting resolution time ~2x for ~80% of critical alerts and auto-routing many alerts
+                                straight to the owning teams.
                             </p>
                             <p class="timeline-text">
-                                • Led migration from an open-source Lua-based API gateway to an in-house
-                                Go-based gateway, developing custom plugins/middleware and
-                                request-mirroring infrastructure to validate V2 behavior against
-                                production V1 traffic before migration.
+                                • Built a merchant risk-screening pipeline that bulk-loaded 30M+ revoked mobile-number records from
+                                CDOT India, then ~100K daily, identifying 1,000+ fraudulent accounts.
                             </p>
                             <p class="timeline-text">
-                                • Automated authorization-policy onboarding across teams and services
-                                through CI validation and approval workflows, removing team dependencies
-                                and reducing on-call effort.
+                                • Made authorization-policy onboarding self-serve for route and service owners through CI validation
+                                and approval workflows, cutting onboarding from days to minutes and freeing team bandwidth.
                             </p>
                             <p class="timeline-text">
-                                • Improved service reliability by resolving Consul failures through
-                                jittered retries and optimized combined data creation, achieving 99.99%
-                                availability during failure recovery.
+                                • Built custom plugins, middleware and V1-vs-V2 request mirroring for the ongoing migration from an
+                                open-source Lua-based API gateway to an in-house Go gateway.
                             </p>
                             <p class="timeline-text">
-                                • Built DepGuard, a centrally managed security automation agent that scans
-                                1K+ repositories for vulnerable external dependencies and raises
-                                remediation PRs through scheduled GitHub CI workflows.
+                                • Kept 99.99% availability during Consul failures by hardening the service with jittered retries and
+                                optimized combined data creation.
                             </p>
                             <p class="timeline-text">
-                                • Automated Funds on Hold (FOH) workflows on the internal SOP platform,
-                                streamlining transaction risk investigations and reducing manual
-                                operational effort by 50%.
+                                • Automated Funds on Hold (FOH) investigations on the internal SOP platform, cutting manual
+                                operational effort by 50% and speeding merchant compliance case resolution.
+                            </p>
+                            <p class="timeline-text">
+                                • Regular on-call engineer who turns recurring issues into fixes and process improvements (self-
+                                serve authorization onboarding, AI alert triage); mentored 3+ interns.
                             </p>
                         </li>
 
@@ -612,6 +610,58 @@
                             <p class="timeline-text">
                                 • Built and deployed Calculator, a Language Translation app with API integration, and a
                                 Notes-making application.
+                            </p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box">
+                            <ion-icon name="code-slash-outline"></ion-icon>
+                        </div>
+
+                        <h3 class="h3">Open-source projects</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                <a href="https://github.com/ashishvats056/pagerlite" target="_blank" rel="noopener">pagerlite</a>
+                            </h4>
+
+                            <span>2026 | Go, SQLite</span>
+
+                            <p class="timeline-text">
+                                • Self-hosted on-call pager in one static binary: takes alerts from 10+ monitoring
+                                tools, escalates via call, SMS, WhatsApp, Slack and email, deduplicates incidents and
+                                bundles alert storms.
+                            </p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                <a href="https://github.com/ashishvats056/claude-away" target="_blank" rel="noopener">claude-away</a>
+                            </h4>
+
+                            <span>2026 | Claude Code hooks, Slack</span>
+
+                            <p class="timeline-text">
+                                • Relays Claude Code's questions to Slack so you can answer from your phone; silence
+                                never counts as approval for risky actions.
+                            </p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                <a href="https://github.com/ashishvats056/plot-twist" target="_blank" rel="noopener">Plot Twist</a>
+                            </h4>
+
+                            <span>2026 | Chrome extension, on-device ML</span>
+
+                            <p class="timeline-text">
+                                • On-device hand-gesture detection that adds real-time video effects to Google Meet
+                                calls.
                             </p>
                         </li>
                     </ol>
@@ -709,7 +759,7 @@
                                 <h5 class="h5">Languages</h5>
                             </div>
 
-                            <p class="skills-category-text">Go • Python • Java</p>
+                            <p class="skills-category-text">Go • Python • Java • PHP • SQL</p>
                         </li>
 
                         <li class="skills-item">
@@ -717,7 +767,7 @@
                                 <h5 class="h5">Backend</h5>
                             </div>
 
-                            <p class="skills-category-text">Distributed Systems • Microservices • REST • gRPC • Data
+                            <p class="skills-category-text">Distributed Systems • Microservices • REST • gRPC • Kafka • Data
                                 Pipelines</p>
                         </li>
 
@@ -726,7 +776,7 @@
                                 <h5 class="h5">Infrastructure</h5>
                             </div>
 
-                            <p class="skills-category-text">CI/CD • Terraform • GitHub • Consul • Gateway Systems</p>
+                            <p class="skills-category-text">CI/CD • Terraform • Consul • API Gateways • Docker • Kubernetes • AWS</p>
                         </li>
 
                         <li class="skills-item">
@@ -734,7 +784,15 @@
                                 <h5 class="h5">Databases</h5>
                             </div>
 
-                            <p class="skills-category-text">PostgreSQL • MySQL • MongoDB • Trino • Hive</p>
+                            <p class="skills-category-text">PostgreSQL • MySQL • MongoDB • Redis • Trino • Hive • SQLite</p>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">AI tooling</h5>
+                            </div>
+
+                            <p class="skills-category-text">MCP Servers • AI Agents • LLM Workflows • Claude Code Hooks</p>
                         </li>
                     </ul>
                 </section>
