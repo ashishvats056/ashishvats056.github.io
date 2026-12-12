@@ -164,11 +164,9 @@
                         <button class="navbar-link" data-nav-link>Resume</button>
                     </li>
 
-                    <!-- Projects nav commented out — re-enable with the projects article when open-source projects are added
                     <li class="navbar-item">
                         <button class="navbar-link" data-nav-link>Projects</button>
                     </li>
-                    -->
 
                     <li class="navbar-item">
                         <button class="navbar-link" data-nav-link>Contact</button>
@@ -618,58 +616,6 @@
                 <section class="timeline">
                     <div class="title-wrapper">
                         <div class="icon-box">
-                            <ion-icon name="code-slash-outline"></ion-icon>
-                        </div>
-
-                        <h3 class="h3">Open-source projects</h3>
-                    </div>
-
-                    <ol class="timeline-list">
-                        <li class="timeline-item">
-                            <h4 class="h4 timeline-item-title">
-                                <a href="https://github.com/ashishvats056/pagerlite" target="_blank" rel="noopener">pagerlite</a>
-                            </h4>
-
-                            <span>2026 | Go, SQLite</span>
-
-                            <p class="timeline-text">
-                                • Self-hosted on-call pager in one static binary: takes alerts from 10+ monitoring
-                                tools, escalates via call, SMS, WhatsApp, Slack and email, deduplicates incidents and
-                                bundles alert storms.
-                            </p>
-                        </li>
-
-                        <li class="timeline-item">
-                            <h4 class="h4 timeline-item-title">
-                                <a href="https://github.com/ashishvats056/claude-away" target="_blank" rel="noopener">claude-away</a>
-                            </h4>
-
-                            <span>2026 | Claude Code hooks, Slack</span>
-
-                            <p class="timeline-text">
-                                • Relays Claude Code's questions to Slack so you can answer from your phone; silence
-                                never counts as approval for risky actions.
-                            </p>
-                        </li>
-
-                        <li class="timeline-item">
-                            <h4 class="h4 timeline-item-title">
-                                <a href="https://github.com/ashishvats056/plot-twist" target="_blank" rel="noopener">Plot Twist</a>
-                            </h4>
-
-                            <span>2026 | Chrome extension, on-device ML</span>
-
-                            <p class="timeline-text">
-                                • On-device hand-gesture detection that adds real-time video effects to Google Meet
-                                calls.
-                            </p>
-                        </li>
-                    </ol>
-                </section>
-
-                <section class="timeline">
-                    <div class="title-wrapper">
-                        <div class="icon-box">
                             <ion-icon name="book-outline"></ion-icon>
                         </div>
 
@@ -798,274 +744,67 @@
                 </section>
             </article>
 
-            <!-- PROJECTS SECTION COMMENTED OUT — re-enable when open-source projects are added
+            <!--
+                - #PROJECTS
+            -->
+
             <article class="projects" data-page="projects">
                 <header>
                     <h2 class="h2 article-title">Projects</h2>
                 </header>
 
                 <section class="projects">
-                    <ul class="filter-list">
-                        <li class="filter-item">
-                            <button class="active" data-filter-btn>
-                                All
-                            </button>
-                        </li>
-
-                        <li class="filter-item">
-                            <button data-filter-btn>Web applications</button>
-                        </li>
-
-                        <li class="filter-item">
-                            <button data-filter-btn>Backend projects</button>
-                        </li>
-
-                        <li class="filter-item">
-                            <button data-filter-btn>Database</button>
-                        </li>
-                    </ul>
-
-                    <div class="filter-select-box">
-                        <button class="filter-select" data-select>
-                            <div class="select-value" data-selecct-value>
-                                Select category
-                            </div>
-
-                            <div class="select-icon">
-                                <ion-icon name="chevron-down"></ion-icon>
-                            </div>
-                        </button>
-
-                        <ul class="select-list">
-                            <li class="select-item">
-                                <button data-select-item>All</button>
-                            </li>
-
-                            <li class="select-item">
-                                <button data-select-item>Web applications</button>
-                            </li>
-
-                            <li class="select-item">
-                                <button data-select-item>
-                                    Backend projects
-                                </button>
-                            </li>
-
-                            <li class="select-item">
-                                <button data-select-item>
-                                    Database
-                                </button>
-                            </li>
-                        </ul>
-                    </div>
-
                     <ul class="project-list">
-                        <li class="project-item active" data-filter-item data-category="database">
-                            <a href="#">
+                        <li class="project-item active" data-filter-item data-category="all">
+                            <a href="https://github.com/ashishvats056/pagerlite" target="_blank" rel="noopener">
                                 <figure class="project-img">
                                     <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
+                                        <ion-icon name="logo-github"></ion-icon>
                                     </div>
 
-                                    <img src="https://img.freepik.com/premium-vector/work-progress-businessman-character-illustration-flat-cartoon-style-work-progress-business-start-up-modern-office-coding-software-development-programmer-working-with-laptop_174479-1.jpg" alt="Work in Progress" loading="lazy" />
+                                    <img src="./assets/images/project-pagerlite.svg" alt="pagerlite" loading="lazy" />
                                 </figure>
 
-                                <h3 class="project-title">Work In Progress</h3>
+                                <h3 class="project-title">pagerlite</h3>
 
-                                <p class="project-category">
-                                    Database
-                                </p>
-                            </a>
-                        </li>
-                        <li class="project-item active" data-filter-item data-category="web applications">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="https://img.freepik.com/premium-vector/work-progress-businessman-character-illustration-flat-cartoon-style-work-progress-business-start-up-modern-office-coding-software-development-programmer-working-with-laptop_174479-1.jpg" alt="Work in Progress" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">Work In Progress</h3>
-
-                                <p class="project-category">
-                                    Web applications
-                                </p>
-                            </a>
-                        </li>
-                        <li class="project-item active" data-filter-item data-category="backend projects">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="https://img.freepik.com/premium-vector/work-progress-businessman-character-illustration-flat-cartoon-style-work-progress-business-start-up-modern-office-coding-software-development-programmer-working-with-laptop_174479-1.jpg" alt="Work in Progress" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">Work In Progress</h3>
-
-                                <p class="project-category">
-                                    Backend projects
-                                </p>
-                            </a>
-                        </li>
-                        <!-- <li class="project-item active" data-filter-item data-category="web development">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">Finance</h3>
-
-                                <p class="project-category">
-                                    Web development
-                                </p>
+                                <p class="project-category">Go • SQLite • On-call pager</p>
                             </a>
                         </li>
 
-                        <li class="project-item active" data-filter-item data-category="web development">
-                            <a href="#">
+                        <li class="project-item active" data-filter-item data-category="all">
+                            <a href="https://github.com/ashishvats056/claude-away" target="_blank" rel="noopener">
                                 <figure class="project-img">
                                     <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
+                                        <ion-icon name="logo-github"></ion-icon>
                                     </div>
 
-                                    <img src="./assets/images/project-2.png" alt="orizon" loading="lazy" />
+                                    <img src="./assets/images/project-claude-away.svg" alt="claude-away" loading="lazy" />
                                 </figure>
 
-                                <h3 class="project-title">Orizon</h3>
+                                <h3 class="project-title">claude-away</h3>
 
-                                <p class="project-category">
-                                    Web development
-                                </p>
+                                <p class="project-category">Claude Code hooks • Slack</p>
                             </a>
                         </li>
 
-                        <li class="project-item active" data-filter-item data-category="web design">
-                            <a href="#">
+                        <li class="project-item active" data-filter-item data-category="all">
+                            <a href="https://github.com/ashishvats056/plot-twist" target="_blank" rel="noopener">
                                 <figure class="project-img">
                                     <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
+                                        <ion-icon name="logo-github"></ion-icon>
                                     </div>
 
-                                    <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy" />
+                                    <img src="./assets/images/project-plot-twist.png" alt="Plot Twist" loading="lazy" />
                                 </figure>
 
-                                <h3 class="project-title">Fundo</h3>
+                                <h3 class="project-title">Plot Twist</h3>
 
-                                <p class="project-category">Web design</p>
+                                <p class="project-category">Chrome extension • On-device ML</p>
                             </a>
                         </li>
-
-                        <li class="project-item active" data-filter-item data-category="applications">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">Brawlhalla</h3>
-
-                                <p class="project-category">Applications</p>
-                            </a>
-                        </li>
-
-                        <li class="project-item active" data-filter-item data-category="web design">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="./assets/images/project-5.png" alt="dsm." loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">DSM.</h3>
-
-                                <p class="project-category">Web design</p>
-                            </a>
-                        </li>
-
-                        <li class="project-item active" data-filter-item data-category="web design">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">MetaSpark</h3>
-
-                                <p class="project-category">Web design</p>
-                            </a>
-                        </li>
-
-                        <li class="project-item active" data-filter-item data-category="web development">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="./assets/images/project-7.png" alt="summary" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">Summary</h3>
-
-                                <p class="project-category">
-                                    Web development
-                                </p>
-                            </a>
-                        </li>
-
-                        <li class="project-item active" data-filter-item data-category="applications">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">Task Manager</h3>
-
-                                <p class="project-category">Applications</p>
-                            </a>
-                        </li>
-
-                        <li class="project-item active" data-filter-item data-category="web development">
-                            <a href="#">
-                                <figure class="project-img">
-                                    <div class="project-item-icon-box">
-                                        <ion-icon name="eye-outline"></ion-icon>
-                                    </div>
-
-                                    <img src="./assets/images/project-9.png" alt="arrival" loading="lazy" />
-                                </figure>
-
-                                <h3 class="project-title">Arrival</h3>
-
-                                <p class="project-category">
-                                    Web development
-                                </p>
-                            </a>
-                        </li> -->
                     </ul>
                 </section>
             </article>
-            <!-- END PROJECTS SECTION COMMENTED OUT -->
 
             <!--
                 - #CONTACT
