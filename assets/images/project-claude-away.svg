@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2e221c"/><stop offset="1" stop-color="#141010"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="280" fill="url(#bg)"/>
+  <g transform="translate(290 58)">
+    <rect width="104" height="176" rx="16" fill="#1c1716" stroke="#d97757" stroke-width="3"/>
+    <rect x="12" y="22" width="72" height="30" rx="8" fill="#3a2b25"/>
+    <rect x="20" y="31" width="52" height="5" rx="2" fill="#d97757"/>
+    <rect x="20" y="40" width="36" height="5" rx="2" fill="#a88d80"/>
+    <rect x="28" y="62" width="64" height="24" rx="8" fill="#d97757"/>
+    <text x="60" y="79" text-anchor="middle" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#1c1716">Approve</text>
+    <rect x="12" y="96" width="72" height="30" rx="8" fill="#3a2b25"/>
+    <rect x="20" y="105" width="56" height="5" rx="2" fill="#a88d80"/>
+    <rect x="20" y="114" width="30" height="5" rx="2" fill="#a88d80"/>
+    <rect x="40" y="158" width="24" height="4" rx="2" fill="#5a4a43"/>
+  </g>
+  <text x="32" y="120" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#f2f2f2">claude-away</text>
+  <text x="34" y="156" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#c9b8af">Answer Claude Code</text>
+  <text x="34" y="178" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" fill="#c9b8af">from your phone via Slack</text>
+  <text x="34" y="228" font-family="Consolas, Menlo, monospace" font-size="13" fill="#d97757">silence never approves</text>
+</svg>
