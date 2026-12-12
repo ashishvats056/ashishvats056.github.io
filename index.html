@@ -764,11 +764,33 @@
 
                                     <img src="./assets/images/project-pagerlite.svg" alt="pagerlite" loading="lazy" />
                                 </figure>
+                            </a>
 
+                            <div class="project-details">
                                 <h3 class="project-title">pagerlite</h3>
 
-                                <p class="project-category">Go • SQLite • On-call pager</p>
-                            </a>
+                                <p class="project-category">Go • SQLite • v0.1.2</p>
+
+                                <p class="project-desc">A self-hosted on-call pager for small teams. Monitoring tools send it alerts; it works out who is on call and reaches them by phone call, SMS, WhatsApp, Slack or email, escalating until someone acknowledges.</p>
+
+                                <ul class="project-highlights">
+                                    <li>One static Go binary and one SQLite file (~14 MB, ~20–25 MB RAM idle): no Redis, queue or database server</li>
+                                    <li>Drop-in webhooks for Alertmanager, Grafana, Datadog, New Relic, CloudWatch, Sentry and more</li>
+                                    <li>Deduplicates incidents, bundles alert storms into one page, retries failed deliveries and escalates</li>
+                                    <li>Acknowledge from a link, by pressing 1 on the call, or with a WhatsApp reply</li>
+                                </ul>
+
+                                <div class="project-links">
+                                    <a href="https://github.com/ashishvats056/pagerlite" target="_blank" rel="noopener">
+                                        <ion-icon name="logo-github"></ion-icon>
+                                        <span>GitHub</span>
+                                    </a>
+                                    <a href="https://github.com/ashishvats056/pagerlite/releases" target="_blank" rel="noopener">
+                                        <ion-icon name="pricetags-outline"></ion-icon>
+                                        <span>Releases</span>
+                                    </a>
+                                </div>
+                            </div>
                         </li>
 
                         <li class="project-item active" data-filter-item data-category="all">
@@ -780,11 +802,28 @@
 
                                     <img src="./assets/images/project-claude-away.svg" alt="claude-away" loading="lazy" />
                                 </figure>
+                            </a>
 
+                            <div class="project-details">
                                 <h3 class="project-title">claude-away</h3>
 
                                 <p class="project-category">Claude Code hooks • Slack</p>
-                            </a>
+
+                                <p class="project-desc">Answer Claude Code's questions from your phone while you're away from your laptop. When a session needs a decision or an approval, claude-away posts it to a private Slack channel and picks up your reply.</p>
+
+                                <ul class="project-highlights">
+                                    <li>PreToolUse and Stop hooks catch question cards and end-of-turn questions while away mode is on</li>
+                                    <li>Unanswered decisions fall back to the recommended option; action approvals pause, because silence is never approval</li>
+                                    <li>One-prompt setup: Claude Code installs, wires up Slack and tests everything end to end</li>
+                                </ul>
+
+                                <div class="project-links">
+                                    <a href="https://github.com/ashishvats056/claude-away" target="_blank" rel="noopener">
+                                        <ion-icon name="logo-github"></ion-icon>
+                                        <span>GitHub</span>
+                                    </a>
+                                </div>
+                            </div>
                         </li>
 
                         <li class="project-item active" data-filter-item data-category="all">
@@ -796,11 +835,28 @@
 
                                     <img src="./assets/images/project-plot-twist.png" alt="Plot Twist" loading="lazy" />
                                 </figure>
+                            </a>
 
+                            <div class="project-details">
                                 <h3 class="project-title">Plot Twist</h3>
 
-                                <p class="project-category">Chrome extension • On-device ML</p>
-                            </a>
+                                <p class="project-category">Chrome extension • MediaPipe • On-device ML</p>
+
+                                <p class="project-desc">A Chrome extension that adds effects to your Google Meet camera: vanish into dust, money rain, a facepalm cartoon of you, and black-and-white Absolute Cinema. Everyone in the call sees them; the controls are visible only to you.</p>
+
+                                <ul class="project-highlights">
+                                    <li>Hand-gesture detection and person segmentation run on-device with MediaPipe</li>
+                                    <li>Raising both hands triggers Absolute Cinema automatically; buttons and shortcuts trigger the rest</li>
+                                    <li>Effects are drawn into the video Meet sends, so everyone in the call sees them</li>
+                                </ul>
+
+                                <div class="project-links">
+                                    <a href="https://github.com/ashishvats056/plot-twist" target="_blank" rel="noopener">
+                                        <ion-icon name="logo-github"></ion-icon>
+                                        <span>GitHub</span>
+                                    </a>
+                                </div>
+                            </div>
                         </li>
                     </ul>
                 </section>
